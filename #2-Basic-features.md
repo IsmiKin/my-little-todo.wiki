@@ -3,8 +3,8 @@
 
 ## API
 
-1. [ ] CRUD actions with mongoose
-2. [ ] Express endpoints to serve UI
+1. [x] CRUD actions with mongoose
+2. [x] Express endpoints to serve UI
 3. [ ] Tests
 
 
