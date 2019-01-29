@@ -1,9 +1,9 @@
 Setup project development environment
 
-1. Create Git repo
-2. Compose .gitignore
-3. Init projects
-	* 3.1 **docker-compose** 
+1. [ ] Create Git repo
+2. [ ] Compose .gitignore
+3. [ ] Init projects
+	* [ ] 3.1 **docker-compose** 
         * Backends services
         * Mongo
         * Mongo Admin UI
