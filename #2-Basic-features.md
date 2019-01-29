@@ -15,5 +15,5 @@
 2. [ ] List all todos
 3. [ ] Delete todo
 4. [ ] Edit todo
-5. [ ] Setup Bootstrap
+5. [x] Setup Bootstrap
 6. [ ] Setup Storybook and apply
