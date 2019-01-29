@@ -15,3 +15,4 @@
 2. [ ] List all todos
 3. [ ] Delete todo
 4. [ ] Edit todo
+5. [ ] Setup Bootstrap
