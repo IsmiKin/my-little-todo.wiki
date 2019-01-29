@@ -1,4 +1,6 @@
-Setup project development environment
+# Setup project development environment
+***
+
 
 1. [x] Create Git repo
 2. [x] Compose .gitignore
