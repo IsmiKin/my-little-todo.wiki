@@ -21,12 +21,12 @@
 		- [x] Dockerfile
 		- [x] Dev git hooks (ex: husky)
 
-[x] 4. Makefile
- 	* Linting
- 	* Tests
- 	* Local run
- 	* Docker image builds
- 	* docker-compose commands
+4. [x] Makefile
+ 	* [x] Linting
+ 	* [x] Tests
+ 	* [x] Local run
+ 	* [x] Docker image builds
+ 	* [x] docker-compose commands
 
 5. [x] Setup Dockerhub images repository
 6. [ ] CI/CD
