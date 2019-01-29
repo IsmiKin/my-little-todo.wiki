@@ -16,3 +16,4 @@
 3. [ ] Delete todo
 4. [ ] Edit todo
 5. [ ] Setup Bootstrap
+6. [ ] Setup Storybook and apply
