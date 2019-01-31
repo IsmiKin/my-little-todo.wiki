@@ -14,6 +14,7 @@
 1. [x] Create new todo
 2. [x] List all todos
 3. [x] Delete todo
-4. [ ] Edit todo
+4. [x] Edit todo
 5. [x] Setup Bootstrap
 6. [x] Setup Storybook and apply
+7. [ ] E2E tests
