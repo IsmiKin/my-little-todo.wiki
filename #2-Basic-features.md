@@ -17,4 +17,3 @@
 4. [x] Edit todo
 5. [x] Setup Bootstrap
 6. [x] Setup Storybook and apply
-7. [ ] E2E tests
