@@ -17,4 +17,4 @@
 4. [x] Edit todo
 5. [x] Setup Bootstrap
 6. [x] Setup Storybook and apply
-7. [ ] Unit tests
+7. [x] Unit tests
